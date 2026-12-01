@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility (A11y)</title>
+    <style>
+        .skip {
+            background-color: #ffa500;
+            padding: 8px;
+            border: 2px solid #000000;
+            position: absolute; /*positions relative to top left of viewport*/
+            left: -999px; /*pushes item off screen, also fun like sans undertale*/
+            top: 10px;
+        }
+        .skip:focus { /*focus is when its tabbed to*/
+            left: 10px;
+        }
+        h1 {
+            font-family: "Condiment", cursive; /*hashtag my google fonts*/
+            font-weight: 400;
+            font-style: normal;
+        }
+
+    </style>
+    <!--stuff for google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Condiment&family=Trade+Winds&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Accessibility</h1>
+    <a href="#skip" class="skip">Skip to Content</a>
+    <nav>
+        <a href="https://www.amazon.com" tabindex="3">Amazon</a><br>
+        <a href="https://www.google.com" tabindex="2">Google</a><br>
+        <a href="https://www.ebay.com" tabindex="1">Ebay</a><br>
+    </nav>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam expedita praesentium aut fuga aperiam, voluptatibus non quam. Debitis, provident eum! Enim pariatur vero sint nostrum eaque dolorem nulla ipsam dolorum?</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam expedita praesentium aut fuga aperiam, voluptatibus non quam. Debitis, provident eum! Enim pariatur vero sint nostrum eaque dolorem nulla ipsam dolorum?</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam expedita praesentium aut fuga aperiam, voluptatibus non quam. Debitis, provident eum! Enim pariatur vero sint nostrum eaque dolorem nulla ipsam dolorum?</p>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam expedita praesentium aut fuga aperiam, voluptatibus non quam. Debitis, provident eum! Enim pariatur vero sint nostrum eaque dolorem nulla ipsam dolorum?</p>
+    <p id="skip">this is the main content of the site</p>
+</body>
+</html>
