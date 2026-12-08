@@ -15,6 +15,7 @@ a {
 a:hover {
     color: #ed8080
 }
+
 .skip {
     background-color: #ffffff;
     padding: 8px;
@@ -34,7 +35,6 @@ a:hover {
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
-    background-position: ;
     
 }
 .characterguide {
@@ -55,9 +55,12 @@ a:hover {
 }
 
 audio {
+    border: 3px solid #000000;
+    background-color: #ffffff;
     position: fixed;
-    bottom: 5px;
-    left: 5px;
+    bottom: -3px;
+    left: -3px;
+    width: 100vw
 }
 
 header {
@@ -81,6 +84,7 @@ header img {
     background-color: #ffffff;
     border: 3px solid #000000;
     padding: 1em;
+    margin: 0px 10px 0px 10px;
 }
 .burgerbuttons {
     display:flex;
@@ -96,6 +100,12 @@ main nav {
     border: 3px solid #000000;
     padding: 1em;
     min-width: 150px;
+}
+main nav p {
+    font-family: "Trade Winds", system-ui;
+    font-style: normal;
+    font-size: 1.5em;
+    font-weight: bold;
 }
 main div {
     background-color: #ffffff;
@@ -158,28 +168,29 @@ footer img {
 }
 .charimg img {
     margin: 0px;
+    max-width: 70vw;
 }
 
 @media only screen and (max-width: 1080px){
     header {
-        margin: auto;
+        margin: 0px 10px 0px 10px;
     }
     header img {
         max-width: 300px;
     }
 
     .mainnav {
-        margin: auto;
+        margin: 0px 10px 0px 10px;
     }
 
     main nav {
         display: none;
     }
     main {
-        margin: auto;
+        margin: 0px 10px 0px 10px;
     }
     footer {
-        margin: auto
+        margin: 0px 10px 0px 10px;
     }
 
 
