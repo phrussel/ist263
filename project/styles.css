@@ -136,6 +136,7 @@ footer {
 .footflex {
     display: flex;
     flex-wrap: wrap;
+    border: none;
 }
 footer div {
     flex: 1;
